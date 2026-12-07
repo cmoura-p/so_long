@@ -174,10 +174,15 @@ The project requires MiniLibX for Linux and the X11 development libraries.
 On Debian or Ubuntu:
 
 ```bash
-sudo apt install build-essential libx11-dev libxext-dev
+sudo apt install build-essential libx11-dev libxext-dev zlib1g-dev
 ```
 
 The MiniLibX library must be available in the `minilibx-linux/` directory at the root of the project.
+You can clone it from:
+
+```bash
+git clone https://github.com/42Paris/minilibx-linux.git
+```
 
 Compile the project:
 
